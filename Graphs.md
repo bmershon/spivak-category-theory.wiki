@@ -9,5 +9,5 @@ A graph can be specified as a bag of sets:
 
 The reason for the use of source and target functions is that this allows us to avoid storing ordered pairs as a means for encoding arrow direction. An arrow is just *f* or *g* rather than (a, b) or (d, c). We decode arrows with *source* and *target*.
 
-*A graph G can be described with two tables*
+*A graph G can be described with two tables.*
 ![screen shot 2016-10-09 at 3 30 21 pm](https://cloud.githubusercontent.com/assets/3190945/19223783/571df526-8e35-11e6-930f-5a8c064a431b.png)
