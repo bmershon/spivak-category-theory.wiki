@@ -5,3 +5,5 @@ and things cannot be undone. Groups are more likely useful in thinking about mec
 where actions are time-reversible.
 
 Given this definition alone, one might immediately think of playing with a Rubik's cube as an example of **groups** at work. Twist, twist, twist. Whoops. Untwist, untwist, untwist.
+
+Fact: An element `m in M` of a Monoid (M, e, ⋆) has at most one inverse.
