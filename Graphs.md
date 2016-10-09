@@ -66,3 +66,7 @@ One interpretation of this product is that one can stay at state a (an arrow ema
 Given this interpretation, one might imagine states which permit jumping back and forth as time progresses: states with an *undo* operation that can take place at any given time, and and unlimited amount of times...
 
 ![screen shot 2016-10-09 at 4 16 21 pm](https://cloud.githubusercontent.com/assets/3190945/19224095/bd4810ec-8e3b-11e6-835b-9aa8e75b9880.png)
+
+The above graph is created by changing the "one way" G in the preceding example to the following:
+
+![screen shot 2016-10-09 at 4 18 22 pm](https://cloud.githubusercontent.com/assets/3190945/19224097/048382ac-8e3c-11e6-8945-130b5c412dc7.png)
