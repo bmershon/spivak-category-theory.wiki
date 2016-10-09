@@ -1,5 +1,9 @@
 An initial curriculum was formed from the [Stanford Category Theory Reading Guide](http://plato.stanford.edu/entries/category-theory/bib.html) as well as an [MIT OCW offering](http://ocw.mit.edu/courses/mathematics/18-s996-category-theory-for-scientists-spring-2013/Syllabus/).
 
+The notes contained in this wiki are designed to serve as a quick lookup and companion to the full text by Spivak.
+
+*Diagrams included in the wiki are often taken from Spivak, as are some direct quotes when a particularly pithy way of characterizing a concept is offered.*
+
 ## Textbooks
 
 - (Primary, gentler introduction) [*Category Theory for the Sciences*](https://github.com/bmershon/category-theory/blob/master/reading/Category_Theory_for_the_Sciences_(MIT_Press)_Spivak.pdf) by David I. Spivak. ([*Old free Version*](https://github.com/bmershon/category-theory/blob/master/reading/Category_Theory_for_Scientists_(Old%20Version)_Spivak.pdf)).
@@ -11,5 +15,3 @@ An initial curriculum was formed from the [Stanford Category Theory Reading Guid
 ## Supplementary reading
 
 - [Abstraction in Technical Computing](https://github.com/JeffBezanson/phdthesis/blob/master/main.pdf) by Jeff Bezanson. This is a PhD thesis revolving around the [Julia](https://en.wikipedia.org/wiki/Julia_(programming_language)) programming language.
-
-*Diagrams included in the wiki are often taken from Spivak, as are some direct quotes when a particularly pithy way of characterizing a concept is offered.*
