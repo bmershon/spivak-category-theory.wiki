@@ -1,6 +1,8 @@
 ## Equivalence relation
 
-
+* **Reflexivity**: (x, x) ∈ R;
+* **Symmetry**: (x, y) ∈ R if and only if (y, x) ∈ R;
+* **Transitivity**: If (x, y) ∈ R and (y, z) ∈ R, then (x, z) ∈ R.
 
 ## Generated equivalence relation
 
