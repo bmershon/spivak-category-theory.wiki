@@ -29,7 +29,7 @@ F := (List(X), [], concat)
 
 Where the set **M** is all lists of **X** (e.g., ```[a, b, b, c, a, b, c]``` if `X := {a, b, c}` is one such list of **X**), the concatenation operator, and the unit element which is the obvious empty set. Concatenating nothing to a list leaves a list unchanged, whether it is prepended or appended.
 
-The set **X** is the set of *generators* for the free monoid **F**. The set of *generators* for the monoid can be thought of as the set of *buttons* which can be pressed, one after another in a list of button presses. A button press can be thought of as an *action*...
+The set **X** is the set of *generators* for the free monoid **F**. The set of *generators* for the monoid can be thought of as the set of *buttons* which can be pressed, one after another in a list of button presses.
 
 #### Congruence
 
