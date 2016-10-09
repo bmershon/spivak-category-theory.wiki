@@ -46,6 +46,6 @@ Gx≔{ x′∈X|∃g∈G such that gx=x′ }.
 
 If G is the rotational group acting on the surface S of the globe (where we rotate about the vertical axis), then for a point x on the surface S, its orbit is the latitude line running through x.
 
-### Equivalence Relations
+### Equivalence Relations in orbits
 
 If y is in the orbit of x, then x is in the orbit of y (symmetry). Also, x is in the orbit of itself, since a group has the unit element e (reflexivity). If x is in the orbit of y and z is in the orbit of y, then z is in the orbit of x (transitivity). Being in the same orbit (on X) is an equivalence relation on X. 
