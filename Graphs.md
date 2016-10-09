@@ -14,7 +14,9 @@ The reason for the use of source and target functions is that this allows us to 
 
 ## Degenerate and special graphs
 
-### Discrete graph
+### Discrete graph (completely unconnected)
 
-*Vertices with no arrows.* With arrows A = ∅, there is a unique function !: A → V, so we have (V, ∅, !, !).
-*All connected*. Take a set **V** of vertices. Let **A** be `V x V`. Let *source* and *target* be projections. That is, instead of naming an arrow *f*, it is named (x1, x9), for example, and `source((x1, x9)) yields x1`.
+With arrows A = ∅, there is a unique function !: A → V, so we have (V, ∅, !, !).
+
+### Indiscrete graph (all connected)
+Take a set **V** of vertices. Let **A** be `V x V`. Let *source* and *target* be projections. That is, instead of naming an arrow *f*, it is named (x1, x9), for example, and `source((x1, x9)) yields x1`.
