@@ -1,6 +1,8 @@
 > The performance of a sequence of several actions is itself the performance of
 an action; a more complex action, but an action nonetheless.
 
+A **monoid** can be construed as a set of actions together with a formula that encodes how a sequence of actions is itself considered an action.
+
 ## Monoid
 
 A *monoid* packages a set **M**, an element *e* in **M**, and an operator `⋆: (M, M) => M` which takes two elements in **M** and returns an element in **M**, such that three rules hold:
