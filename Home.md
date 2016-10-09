@@ -1,6 +1,6 @@
 An initial curriculum was formed from the [Stanford Category Theory Reading Guide](http://plato.stanford.edu/entries/category-theory/bib.html) as well as an [MIT OCW offering](http://ocw.mit.edu/courses/mathematics/18-s996-category-theory-for-scientists-spring-2013/Syllabus/).
 
-The notes contained in this wiki are designed to serve as a quick lookup and companion to the full text by Spivak. When possible, *plain English* attempts at explication are favored, where rigor is left to the full text. If anything, the notes should help to orient oneself around the *territory* of the material to learn. Dive in to any page of interest.
+The notes contained in this wiki are designed to serve as a quick lookup and companion to the full text by Spivak. When possible, *plain English* attempts at explication are favored, where rigor is left to the full text. It is often the case that a concept will be referred to later in the text and a quick reminder is needed of its early introduction. If anything, the notes should help to orient oneself around the *territory* of the material to learn. Dive in to any page of interest.
 
 *Diagrams included in the wiki are often taken from Spivak, as are some direct quotes when a particularly pithy way of characterizing a concept is offered.*
 
