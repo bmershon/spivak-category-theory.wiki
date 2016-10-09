@@ -11,3 +11,9 @@ The reason for the use of source and target functions is that this allows us to 
 
 *A graph G can be described with two tables.*
 ![screen shot 2016-10-09 at 3 30 21 pm](https://cloud.githubusercontent.com/assets/3190945/19223783/571df526-8e35-11e6-930f-5a8c064a431b.png)
+
+## Degenerate graphs
+
+### Discrete graph
+
+*Vertices with no arrows.* With arrows A = ∅, there is a unique function !: A → V, so we have (V, ∅, !, !).
