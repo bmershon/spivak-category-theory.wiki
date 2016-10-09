@@ -41,6 +41,8 @@ Let [ℕ] = (ℕ, ℕ, n ↦n, n ↦ n + 1) be the graph depicted:
 
 ![screen shot 2016-10-09 at 4 08 15 pm](https://cloud.githubusercontent.com/assets/3190945/19224056/9ccd119c-8e3a-11e6-8f82-5b70819f4c46.png)
 
+We have timestamps and unit intervals (quanta) of time between them.
+
 ## Products of Graphs
 
 Fun example using the timeline graph (with unit steps in time):
