@@ -33,5 +33,7 @@ All isometries of ℝ3, i.e., all functions ℝ3 → ℝ3 that preserve distance
 
 ## Permutation
 
+Iso(X) ≔ {f : X → X | f is an isomorphism} is a group.
+
 ![screen shot 2016-10-09 at 2 47 02 pm](https://cloud.githubusercontent.com/assets/3190945/19223532/5f3e7952-8e2f-11e6-9897-476f18e4bee9.png)
 
