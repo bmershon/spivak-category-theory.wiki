@@ -72,3 +72,15 @@ The above graph is created by changing the "one way" G in the preceding example 
 ![screen shot 2016-10-09 at 4 18 22 pm](https://cloud.githubusercontent.com/assets/3190945/19224097/048382ac-8e3c-11e6-8945-130b5c412dc7.png)
 
 One can move from a to b and back again, as well as stay at either state.
+
+## Features of source and target functions
+
+### Equalizer
+
+There is an equalizer of *source* and *target*: the set of loops within the graph, where a loop is an arrow that emanates from and points to the same vertex.
+
+### Coequalizer 
+
+When we think coequalizer, we should think quotients and *classes*.
+
+The coequalizer of *source* and *target* is the set of connected components in graph G.
