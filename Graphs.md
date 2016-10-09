@@ -59,4 +59,4 @@ We get the following:
 
 ![screen shot 2016-10-09 at 4 07 25 pm](https://cloud.githubusercontent.com/assets/3190945/19224051/7b6986a2-8e3a-11e6-9690-13bcfde7b377.png)
 
-One interpretation of this is that one can stay at state a (an arrow emanates from a and comes back to itself). Or, one can move to state b. With the introduction of time brought by taking the product [ℕ] × G, we have the notion of staying at a while time progresses and then at some quantum timestamp, moving to state b for the rest of time.
+One interpretation of this product is that one can stay at state a (an arrow emanates from a and comes back to itself). Or, one can move to state b. With the introduction of time brought by taking the product [ℕ] × G, we have the notion of staying at a while time progresses and then at some quantum timestamp, moving to state b for the rest of time.
