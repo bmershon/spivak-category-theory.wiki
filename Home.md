@@ -12,4 +12,4 @@ An initial curriculum was formed from the [Stanford Category Theory Reading Guid
 
 - [Abstraction in Technical Computing](https://github.com/JeffBezanson/phdthesis/blob/master/main.pdf) by Jeff Bezanson. This is a PhD thesis revolving around the [Julia](https://en.wikipedia.org/wiki/Julia_(programming_language)) programming language.
 
-*Diagrams included in the wiki are often taken from Spivak.*
+*Diagrams included in the wiki are often taken from Spivak, as are some direct quotes when a particularly pithy way of characterizing a concept is offered by Spivak.*
