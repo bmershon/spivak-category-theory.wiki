@@ -81,6 +81,6 @@ There is an equalizer of *source* and *target*: the set of loops within the grap
 
 ### Coequalizer 
 
-When we think coequalizer, we should think quotients and *classes*.
+When we think [coequalizer](https://github.com/bmershon/spivak-category-theory/wiki/Coequalizer), we should think quotients and *classes*.
 
 The coequalizer of *source* and *target* is the set of connected components in graph G.
