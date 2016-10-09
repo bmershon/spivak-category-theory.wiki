@@ -93,7 +93,7 @@ Cyclic monoids are either infinite or finite. If one does not admit a relation, 
 
 The verbiage: *an M action on S*, where M is a set used by a monoid and S is a set.
 
-An M action on S, is a function `α(m, s) => s` such that:
+An M action on S, is a function `α(m: M, s: S): S` such that:
 
 * `α(e, s) yields s`
 * `α(m, α(n, s)) yields the same as α(⋆(m, n), s)`
