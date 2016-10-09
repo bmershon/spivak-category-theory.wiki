@@ -100,3 +100,7 @@ The following mapping is created for the vertices of G taken to vertices of G`.
 ![screen shot 2016-10-09 at 5 24 10 pm](https://cloud.githubusercontent.com/assets/3190945/19224543/5da4e7a0-8e45-11e6-931e-358d9b904c37.png)
 
 This is a *homomorphism*, but not an *isomorphism*. The assignment of vertices given, the function taking arrows in **A** to arrows in **A'** is unique in this particular example.
+
+### Paths in a graph
+
+It turns out a path of length in in a graph is homomorphic to a chain graph. Furthermore, there is an isomorphism  between graph homomorphisms [n] → G and the set of paths through the graph. That is, to come up with a path is to come up with a graph homomorphism. This does NOT mean any graph homomorphism is isomorphic to a chain graph.
