@@ -90,3 +90,7 @@ source(v) = target(v) for all v in V
 ```
 
 If you admit x ~ y into the relation because x has an arrow to y, then you must admit y ~ x, as well as x ~ x and y ~ y. Transitivity follows as our intuition would dictate from the notion of "connected components": follow the arrows to all vertices within a connected component.
+
+## Graph homomorphisms
+
+Where arrows are sent is completely determined by where vertices are sent, and vice versa.
