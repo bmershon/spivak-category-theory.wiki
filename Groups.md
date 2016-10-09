@@ -13,3 +13,23 @@ Fact: An element `m in M` of a Monoid (M, e, ⋆) has at most one inverse. This 
 The monoid (ℕ, 0, +) is not a group, but (ℤ, 0, +) is a group. Every element of the monoid built from the integers has an inverse (the one built from the natural numbers sees only the unit element as having an inverse). This gives rise to the definition of a group:
 
 A group is a monoid (M, e, ⋆) in which every element m ∈ M has an inverse.
+
+Groups are all about symmetries.
+
+### Examples of groups (with interesting symmetries)
+
+#### Dihedral group of order eight
+
+```
+{ e,ρ,ρ2,ρ3,ϕ,ϕρ,ϕρ2,ϕρ3 }
+where
+ρ = clockwise 90 degrees
+ϕ flip across vertical axis 
+```
+
+#### Euclidean Group (E3)
+
+All isometries of ℝ3, i.e., all functions ℝ3 → ℝ3 that preserve distances.
+
+
+
