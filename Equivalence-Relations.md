@@ -4,7 +4,9 @@
 * **Symmetry**: (x, y) ∈ R if and only if (y, x) ∈ R;
 * **Transitivity**: If (x, y) ∈ R and (y, z) ∈ R, then (x, z) ∈ R.
 
-## Generated equivalence relation
+## Generated equivalence relations
+
+One can take a relation R that is not an equivalence relation and add structure to it in the most compact way such that it becomes an equivalence relation:
 
 Let X be a set and R ⊆ X × X any subset. There exists a relation S ⊆ X × X such that
 
