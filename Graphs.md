@@ -93,4 +93,10 @@ If you admit x ~ y into the relation because x has an arrow to y, then you must 
 
 ## Graph homomorphisms
 
-Where arrows are sent is completely determined by where vertices are sent, and vice versa.
+Where arrows are sent is constrained by where vertices are sent, and vice versa.
+
+The following mapping is created for the vertices of G taken to vertices of G`.
+
+![screen shot 2016-10-09 at 5 24 10 pm](https://cloud.githubusercontent.com/assets/3190945/19224543/5da4e7a0-8e45-11e6-931e-358d9b904c37.png)
+
+This is a *homomorphism*, but not an *isomorphism*. The assignment of vertices given, the function taking arrows in **A** to arrows in **A'** is unique in this particular example.
