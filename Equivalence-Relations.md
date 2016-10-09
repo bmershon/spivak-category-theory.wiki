@@ -6,7 +6,7 @@
 
 ## Generated equivalence relations
 
-One can take a relation R that is not an equivalence relation and add structure to it in the most compact way such that it becomes an equivalence relation:
+One can take a relation R that is not an equivalence relation and add structure to it in the most compact way such that it becomes an equivalence relation. This is necessary if one wants to use R to create equivalence classes.
 
 Let X be a set and R ⊆ X × X any subset. There exists a relation S ⊆ X × X such that
 
