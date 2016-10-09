@@ -6,4 +6,10 @@ where actions are time-reversible.
 
 Given this definition alone, one might immediately think of playing with a Rubik's cube as an example of **groups** at work. Twist, twist, twist. Whoops. Untwist, untwist, untwist.
 
-Fact: An element `m in M` of a Monoid (M, e, ⋆) has at most one inverse.
+Fact: An element `m in M` of a Monoid (M, e, ⋆) has at most one inverse. This follows from the associative law for monoids.
+
+## Group
+
+The monoid (ℕ, 0, +) is not a group, but (ℤ, 0, +) is a group. Every element of the monoid built from the integers has an inverse (the one built from the natural numbers sees only the unit element as having an inverse). This gives rise to the definition of a group:
+
+A group is a monoid (M, e, ⋆) in which every element m ∈ M has an inverse.
