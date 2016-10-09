@@ -3,3 +3,5 @@ A key insight into the nature of groups recognizes their relation to monoids: Gr
 > Monoids are likely useful in thinking about diffusion, in which time plays a role
 and things cannot be undone. Groups are more likely useful in thinking about mechanics,
 where actions are time-reversible.
+
+Given this definition alone, one might immediately think of playing with a Rubik's cube as an example of **groups** at work. Twist, twist, twist. Whoops. Untwist, untwist, untwist.
