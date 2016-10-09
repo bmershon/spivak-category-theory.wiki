@@ -26,3 +26,37 @@ Each vertex is connected to every other vertex backwards and forwards because (a
 ### Me graph
 
 Every vertex has an arrow from itself to itself and no other arrows.
+
+### Chain Graph
+
+n arrows and n+1 vertices.
+
+### Singularity Graph
+
+n arrows and n+1 vertices, where n = 0.
+
+### Timeline Graph
+
+Let [ℕ] = (ℕ, ℕ, n ↦n, n ↦ n + 1) be the graph depicted:
+
+![screen shot 2016-10-09 at 4 08 15 pm](https://cloud.githubusercontent.com/assets/3190945/19224056/9ccd119c-8e3a-11e6-8f82-5b70819f4c46.png)
+
+## Products of Graphs
+
+Fun example using the timeline graph (with unit steps in time):
+
+Start with a graph G:
+
+![screen shot 2016-10-09 at 4 09 52 pm](https://cloud.githubusercontent.com/assets/3190945/19224063/d476ff22-8e3a-11e6-8260-b0230a7edc81.png)
+
+Then use the timeline graph to introduce the notion of *time* (whoah):
+
+![screen shot 2016-10-09 at 4 08 15 pm](https://cloud.githubusercontent.com/assets/3190945/19224056/9ccd119c-8e3a-11e6-8f82-5b70819f4c46.png)
+
+Let T(G) = (V × ℕ, A × ℕ, src′, tgt′) be a new graph, where for a ∈ A and n ∈ ℕ, we have src′(a, n) ≔ (src(a), n) and tgt′(a, n) = (tgt(a), n + 1).
+
+We get the following:
+
+![screen shot 2016-10-09 at 4 07 25 pm](https://cloud.githubusercontent.com/assets/3190945/19224051/7b6986a2-8e3a-11e6-9690-13bcfde7b377.png)
+
+One interpretation of this is that one can stay at state a (an arrow emanates from a and comes back to itself). Or, one can move to state b. With the introduction of time brought by taking the product [ℕ] × G, we have the notion of staying at a while time progresses and then at some quantum timestamp, moving to state b for the rest of time.
