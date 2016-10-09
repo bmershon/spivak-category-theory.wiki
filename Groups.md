@@ -37,3 +37,11 @@ Iso(X) ≔ {f : X → X | f is an isomorphism} is a group.
 
 ![screen shot 2016-10-09 at 2 47 02 pm](https://cloud.githubusercontent.com/assets/3190945/19223532/5f3e7952-8e2f-11e6-9897-476f18e4bee9.png)
 
+
+## Orbit 
+
+For any point x ∈ X, the orbit of x, denoted Gx, is the set
+
+Gx≔{ x′∈X|∃g∈G such that gx=x′ }.
+
+If G is the rotational group acting on the surface S of the globe (where we rotate about the vertical axis), then for a point x on the surface S, its orbit is the latitude line running through x.
