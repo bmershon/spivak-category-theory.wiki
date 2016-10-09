@@ -22,3 +22,7 @@ With arrows A = ∅, there is a unique function !: A → V, so we have (V, ∅, 
 Take a set **V** of vertices. Let **A** be `V x V`. Let *source* and *target* be projections. That is, instead of naming an arrow *f*, it is named (x1, x9), for example, and `source((x1, x9)) yields x1`.
 
 Each vertex is connected to every other vertex backwards and forwards because (a, b) and (b, a) are both in `V x V`. Also, (a, a) is in `V x V`, so each vertex has an arrow from itself to itself.
+
+### Me graph
+
+Every vertex has an arrow from itself to itself and no other arrows.
