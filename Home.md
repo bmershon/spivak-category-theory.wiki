@@ -9,9 +9,10 @@ The notes contained in this wiki are designed to serve as a quick lookup and com
 - (Primary, gentler introduction) [*Category Theory for the Sciences*](https://github.com/bmershon/category-theory/blob/master/reading/Category_Theory_for_the_Sciences_(MIT_Press)_Spivak.pdf) by David I. Spivak. ([*Old free Version*](https://github.com/bmershon/category-theory/blob/master/reading/Category_Theory_for_Scientists_(Old%20Version)_Spivak.pdf)).
   - [Reading Guide](http://ocw.mit.edu/courses/mathematics/18-s996-category-theory-for-scientists-spring-2013/readings/) from David Spivak's 2013 MIT OCW offering.
   - [Amazon](https://www.amazon.com/Category-Theory-Sciences-MIT-Press/dp/0262028131).
+  - [Free HTML version](http://category-theory.mitpress.mit.edu/toc.html#chap-4) (in Spivak's words, less fun).
+
 - (Secondary, more abstract companion to Spivak) [*Category Theory*](https://github.com/bmershon/category-theory/blob/master/reading/awodey-2006-category_theory.pdf) by Steve Awodey.
   - [Amazon](https://www.amazon.com/Category-Theory-Oxford-Logic-Guides/dp/0199237182/ref=sr_1_2?s=books&ie=UTF8&qid=1474175915&sr=1-2&keywords=category+theory).
-- [Free HTML version](http://category-theory.mitpress.mit.edu/toc.html#chap-4) (in Spivak's words, less fun).
 
 ## Supplementary reading
 
