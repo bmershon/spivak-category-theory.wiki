@@ -62,7 +62,7 @@ meet({1, 2, 3}, {2, 3, 5}) yields {2, 3}
 join({1, 2, 3}, {2, 3, 5}) yields {1, 2, 3, 5}
 ```
 
-In the join operation above, it would clearly not be the "least upper bound" if we were to say it yields `{1, 2, 3, 4, 5, 9, 47}`.
+In the join operation above, it would clearly not be the "least upper bound" if we were to say it yields `{1, 2, 3, 4, 5, 9, 47}`. The join is the least element (subset) which is greater than (contains) the two elements (subsets) being joined.
 
 ### Monoid structures on meets and joins
 
