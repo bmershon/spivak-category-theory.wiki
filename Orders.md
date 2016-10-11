@@ -39,8 +39,8 @@ Instead of intersecting all equivalence relations containing relation R to get t
 
 Let Rg be the generated relation from an existing relation realized from paths in graph G:
 
-* **Containment**. If (x, y) ∈ R, then (x,y)∈Rg. That is, R⊆Rg.
-* **Reflexivity**. For all x ∈ X, we have (x,x)∈Rg.
-* **Transitivity**. For all x, y, z ∈ X, if (x,y)∈Rg and (y,z)∈Rg , then (x,z)∈Rg.
+* **Containment**. If (x, y) ∈ R, then (x,y) ∈ Rg. That is, R ⊆ Rg.
+* **Reflexivity**. For all x ∈ X, we have (x,x) ∈ Rg.
+* **Transitivity**. For all x, y, z ∈ X, if (x,y) ∈ Rg and (y,z) ∈ Rg , then (x,z) ∈ Rg.
 
 
