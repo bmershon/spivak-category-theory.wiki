@@ -91,3 +91,9 @@ The join operation for two nodes finds the *union*, which is the least upper bou
 ## Opposite orders
 
 Basically, it's easiest to define everything that has been defined up to this point using the less-than symbol. This plays nicely with the efforts taken to generalize intersections and unions of subsets created by the power-set function. The *opposite order** reverses the order everything. Meets become joins, and joins become meets.
+
+## Morphisms of Orders
+
+A structure preserving function on orders (preorder, partial, or linear).
+
+A function f:S→S′ such that, for every pair of elements s1, s2 ∈ S, if s1 ⩽ s2, then f(s1) ⩽′ f(s2).
