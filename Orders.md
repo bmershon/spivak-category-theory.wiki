@@ -28,3 +28,7 @@ Let G be a graph.
 * A *preorder* on the vertices arises by letting an arrow from a to b indicate a ⩽ b.
 * If there are no loops in the graph, then there is a *partial order* on the vertices.
 * If there is a path between any two vertices a and b in G, then there is a *linear order* on the vertices.
+
+## Generated preorders
+
+In the same way that every relation [generates an equivalence relation](https://github.com/bmershon/spivak-category-theory/wiki/Equivalence-Relations#generated-equivalence-relations) that is minimal in some sense, every relation generates a preorder.
