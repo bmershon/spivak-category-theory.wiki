@@ -55,4 +55,8 @@ In the graph interpretation of *cliques*, we have a partial order prohibiting *n
 
 A *meet* is a *greatest lower bound* and a *join* is a *least upper bound* of two elements t and s in preorder (S, ⩽ ).
 
-*Meet* and *join* are generalized intersection and union operations, respectively. One can imagine a *meet* being analogous to taking the intersection of subsets generated from the [Powerset](https://github.com/bmershon/spivak-category-theory/wiki/Powerset) of some set X. The "less than" relation among the subsets comes from the natural subset relation `⊆`.
+*Meet* and *join* are generalized intersection and union operations, respectively. One can imagine a *meet* being analogous to taking the intersection of subsets generated from the [Powerset](https://github.com/bmershon/spivak-category-theory/wiki/Powerset) of some set X. The "less than" relation among the subsets comes from the natural subset relation `⊆`. For example:
+
+```
+union({ 1, 2, 3 }, {2, 3, 5}) yields {2, 3}
+```
