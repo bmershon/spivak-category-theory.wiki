@@ -50,3 +50,9 @@ Algorithmically, one can imagine stepping up from R-Paths of length 0 through R-
 A clique is a subset S′ ⊆ S such that for each a, b ∈ S′, one has a ⩽ b.
 
 In the graph interpretation of *cliques*, we have a partial order prohibiting *nontrivial cliques*: a partial order on a graph's vertices means there are no loops with more than two vertices. Imagining arrows as meaning is friends with, we have a clique representing vertices who are all friends with one another (anyone vertex can go out for a beer with any other vertex without other vertices tagging along).
+
+## Meets and Joins
+
+A *meet* is a *greatest lower bound* and a *join* is a *least upper bound* of two elements t and s in preorder (S, ⩽ ).
+
+*Meet* and *join* are generalized intersection and union operations, respectively. One can imagine a meet being analogous to taking the intersection of subsets generated from the [Powerset](https://github.com/bmershon/spivak-category-theory/wiki/Powerset) of some set X.
