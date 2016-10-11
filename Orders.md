@@ -73,7 +73,11 @@ If we let the set S be the power-set of some set X, then we can create monoid st
 Let the Meet monoid be (S, X, _intersect_). The unit element is necessarily all of X, so we can ensure that:
 
 ```
-⋆(s, X) = s
+intersect(s, X) = s
 ```
 
 Let the Join monoid be (S, {}, _union_). Similarly, we are guaranteeing that the unit element does its job.
+
+```
+union(s, {}) = s
+```
