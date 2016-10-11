@@ -13,11 +13,11 @@ If (s, s') ⊆ R, write s ⩽ s'. R is a *preorder* if for all s, s', s'' in S, 
 
 The smallest preorder relation that can be put on S is to let a ⩽ b iff a = b.
 
-### Indiscrete preorder relation that can be put on S is to *connect everything*:
+### Indiscrete preorder 
+
+The largest relation that can be put on S is to *connect everything*:
 
 a ⩽ b for all a, b ∈ S
-
-The largest relation that can be put on 
 
 ## Partial order
 
