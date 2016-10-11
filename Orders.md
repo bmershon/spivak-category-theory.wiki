@@ -47,4 +47,4 @@ Algorithmically, one can imagine stepping up from R-Paths of length 0 through R-
 
 ### Cliques
 
-A clique is a subset S′ ⊆ S such that for each a, b ∈ S′, one has a ⩽ b.
+A clique is a subset S′ ⊆ S such that for each a, b ∈ S′, one has a ⩽ b. Imagining arrows as meaning *is friends with*, we have a *clique* representing vertices who are all friends with one another (anyone vertex can go out for a beer with any other vertex without other vertices tagging along).
