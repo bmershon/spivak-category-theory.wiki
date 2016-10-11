@@ -58,8 +58,8 @@ A *meet* is a *greatest lower bound* and a *join* is a *least upper bound* of tw
 *Meet* and *join* are generalized intersection and union operations, respectively. One can imagine a *meet* being analogous to taking the intersection of subsets generated from the [Powerset](https://github.com/bmershon/spivak-category-theory/wiki/Powerset) of some set X. The "less than" relation among the subsets comes from the natural subset relation `⊆`. For example:
 
 ```
-meet({ 1, 2, 3 }, {2, 3, 5}) yields {2, 3}
-join({ 1, 2, 3 }, {2, 3, 5}) yields { 1, 2, 3, 5}
+meet({1, 2, 3}, {2, 3, 5}) yields {2, 3}
+join({1, 2, 3}, {2, 3, 5}) yields {1, 2, 3, 5}
 ```
 
-In the join operation above, it would clearly not be the "least upper bound" if we were to say it yields `{ 1, 2, 3, 4, 5, 9, 47}`.
+In the join operation above, it would clearly not be the "least upper bound" if we were to say it yields `{1, 2, 3, 4, 5, 9, 47}`.
