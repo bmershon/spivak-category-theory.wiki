@@ -35,6 +35,8 @@ In the same way that every relation [generates an equivalence relation](https://
 
 ### R-Paths
 
+
+
 Instead of intersecting all equivalence relations containing relation R to get the generated equivalence relation, we instead augment an existing graph with additional arrows:
 
 Let Rg be the generated relation from an existing relation realized from paths in graph G:
@@ -42,5 +44,7 @@ Let Rg be the generated relation from an existing relation realized from paths i
 * **Containment**. If (x, y) ∈ R, then (x,y) ∈ Rg. That is, R ⊆ Rg.
 * **Reflexivity**. For all x ∈ X, we have (x,x) ∈ Rg (add self loops).
 * **Transitivity**. For all x, y, z ∈ X, if (x,y) ∈ Rg and (y,z) ∈ Rg , then (x,z) ∈ Rg (add straight-shot connections).
+
+Algorithmically, one can imagine stepping up from R-Paths of length 0 through R-Paths of length n, adding relevant paths as you go in order to satisfy the three rules above. This process will give you a preorder on the graph G which started with connections specified by relation R.
 
 
