@@ -1,1 +1,1 @@
-Notes contained in this wiki authored by [Brooks Mershon](http://brooksmershon.com) in the course of studying the material.
+Notes contained in this wiki were authored by [Brooks Mershon](http://brooksmershon.com) while working through Spivak and related materials.
