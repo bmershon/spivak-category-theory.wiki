@@ -1,3 +1,7 @@
+## Binary Relation
+
+Let X be a set and R ⊆ X × X any subset. R is a binary relation; it is a collection of ordered pairs.
+
 ## Equivalence relation
 
 * **Reflexivity**: (x, x) ∈ R;
