@@ -1,1 +1,1 @@
-Notes contained in this wiki were authored by [Brooks Mershon](http://brooksmershon.com).
+Author(s): [Brooks Mershon](http://brooksmershon.com).
