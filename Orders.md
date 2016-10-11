@@ -11,13 +11,13 @@ If (s, s') ⊆ R, write s ⩽ s'. R is a *preorder* if for all s, s', s'' in S, 
 
 ## Partial order
 
-Like a preorder, but an additional property of antisymmetry holds for any two elements in S:
+A preorder, but an additional property of antisymmetry holds for any two elements in S:
 
 * **Antisymmetry**: If s ⩽ s′ and s′ ⩽ s, then s = s′.
 
 ## Linear Order
 
-Like a partial order, but the property of comparability holds for any two elements in S:
+A partial order, but the property of comparability holds for any two elements in S:
 
 * **Comparability**: Either s ⩽ s′ or s′ ⩽ s.
 
