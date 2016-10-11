@@ -9,6 +9,16 @@ If (s, s') ⊆ R, write s ⩽ s'. R is a *preorder* if for all s, s', s'' in S, 
 * **Reflexivity**: s ⩽ s, and
 * **Transitivity**: if s ⩽ s′ and s′ ⩽ s″, then s ⩽ s″.
 
+### Discrete preorder
+
+The smallest preorder relation that can be put on S is to let a ⩽ b iff a = b.
+
+### Indiscrete preorder relation that can be put on S is to *connect everything*:
+
+a ⩽ b for all a, b ∈ S
+
+The largest relation that can be put on 
+
 ## Partial order
 
 A preorder, but an additional property of antisymmetry holds for any two elements in S:
