@@ -45,6 +45,6 @@ Let Rg be the generated relation from an existing relation realized from paths i
 * **Reflexivity**. For all x ∈ X, we have (x,x) ∈ Rg (add self loops).
 * **Transitivity**. For all x, y, z ∈ X, if (x,y) ∈ Rg and (y,z) ∈ Rg , then (x,z) ∈ Rg (add straight-shot connections).
 
-Algorithmically, one can imagine stepping up from R-Paths of length 0 through R-Paths of length n, adding relevant paths as you go in order to satisfy the three rules above. This process will give you a preorder on the graph G which started with connections specified by relation R.
+Algorithmically, one can imagine stepping up from R-Paths of length 0 through R-Paths of length n, adding relevant paths as you go in order to satisfy the three rules above. This process will give you a preorder on the graph G which started with connections specified by relation R. One terminates the process when a given level n yields no new arrows.
 
 
