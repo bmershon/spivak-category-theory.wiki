@@ -29,13 +29,11 @@ Let G be a graph.
 * If there are no loops in the graph, then there is a *partial order* on the vertices.
 * If there is a path between any two vertices a and b in G, then there is a *linear order* on the vertices.
 
-## Generated preorders
+### Generated preorders
 
 In the same way that every relation [generates an equivalence relation](https://github.com/bmershon/spivak-category-theory/wiki/Equivalence-Relations#generated-equivalence-relations) that is minimal in some sense, every relation generates a preorder.
 
-### R-Paths
-
-
+#### R-Paths
 
 Instead of intersecting all equivalence relations containing relation R to get the generated equivalence relation, we instead augment an existing graph with additional arrows:
 
@@ -47,4 +45,6 @@ Let Rg be the generated relation from an existing relation realized from paths i
 
 Algorithmically, one can imagine stepping up from R-Paths of length 0 through R-Paths of length n, adding relevant paths as you go in order to satisfy the three rules above. This process will give you a preorder on the graph G which started with connections specified by relation R. One terminates the process when a given level n yields no new arrows.
 
+### Cliques
 
+A clique is a subset S′ ⊆ S such that for each a, b ∈ S′, one has a ⩽ b.
