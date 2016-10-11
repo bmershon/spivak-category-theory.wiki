@@ -11,7 +11,7 @@ If (s, s') ⊆ R, write s ⩽ s'. R is a *preorder* if for all s, s', s'' in S, 
 
 ## Partial order
 
-Like a preorder, but some elements can be "equal". An additional property holds for any two elements in S:
+Like a preorder, but an additional property of antisymmetry holds for any two elements in S:
 
 * **Antisymmetry**: If s ⩽ s′ and s′ ⩽ s, then s = s′.
 
@@ -21,8 +21,10 @@ Like a partial order, but the property of comparability holds for any two elemen
 
 * **Comparability**: Either s ⩽ s′ or s′ ⩽ s.
 
+## Graph Interpretation of orders
 
+Let G be a graph.
 
-
-
-
+* A *preorder* on the vertices arises by letting an arrow from a to b indicate a ⩽ b.
+* If there are no loops in the graph, then there is a *partial order* on the vertices.
+* If there is a path between any two vertices a and b in G, then there is a *linear order* on the vertices.
