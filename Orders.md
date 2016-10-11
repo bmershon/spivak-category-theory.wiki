@@ -11,7 +11,7 @@ If (s, s') ⊆ R, write s ⩽ s'. R is a *preorder* if for all s, s', s'' in S, 
 
 ## Partial order
 
-Like a preorder, but some elements can be "equal". An additional property holds
+Like a preorder, but some elements can be "equal". An additional property holds for any two elements in S:
 
 * **Antisymmetry**: If s ⩽ s′ and s′ ⩽ s, then s = s′.
 
