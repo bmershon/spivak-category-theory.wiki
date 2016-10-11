@@ -1,3 +1,5 @@
+## Power-set
+
 All subsets of a set X. So-called because the cardinality of this set is:
 
 ```
