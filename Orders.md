@@ -70,13 +70,13 @@ If we let the set S be the power-set of some set X, then we can create monoid st
 
 #### Meet monoid
 
-Let the Meet monoid be (S, X, _intersect_). The unit element is necessarily all of X, so we can ensure that:
+Let the Meet monoid be (power-set(X), X, _intersect_). The unit element is necessarily all of X, so we can ensure that:
 
 ```
 intersect(s, X) = s
 ```
 
-Let the Join monoid be (S, {}, _union_). Similarly, we are guaranteeing that the unit element "does nothing":
+Let the Join monoid be (power-set(X), {}, _union_). Similarly, we are guaranteeing that the unit element "does nothing":
 
 ```
 union(s, {}) = s
