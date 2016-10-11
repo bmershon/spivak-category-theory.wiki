@@ -1,1 +1,1 @@
-Notes by [Brooks Mershon](http://brooksmershon.com)
+Notes by [Brooks Mershon](http://brooksmershon.com).
