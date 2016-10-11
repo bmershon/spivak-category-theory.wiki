@@ -81,3 +81,7 @@ Let the Join monoid be (power-set(X), {}, _union_). Similarly, we are guaranteei
 ```
 union(s, {}) = s
 ```
+
+## Trees as orders
+
+A tree (let the root be the smallest node) is a partial order. This is because antisymmetry exists due to the strict arrows go "downwards" rule. However, trees are usually not linear orders because they are usually not a boring chain. Different nodes at the same level are not comparable, yet they are not equal to one another.
