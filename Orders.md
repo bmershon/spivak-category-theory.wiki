@@ -87,3 +87,7 @@ union(s, {}) = s
 A tree (let the root be the largest node) is a partial order. This is because antisymmetry exists due to the strict arrows go "downwards" rule. However, trees are usually not linear orders because they are usually not a boring chain. Different nodes at the same level are not comparable, yet they are not equal to one another.
 
 The join operation for two nodes finds the *union*, which is the least upper bound. This is the closest mutual ancestor for two nodes in the tree.
+
+## Opposite orders
+
+Basically, it's easiest to define everything that has been defined up to this point using the less-than symbol. This plays nicely with the efforts taken to generalize intersections and unions of subsets created by the power-set function. The *opposite order** reverses the order everything. Meets become joins, and joins become meets.
