@@ -76,7 +76,7 @@ Let the Meet monoid be (S, X, _intersect_). The unit element is necessarily all 
 intersect(s, X) = s
 ```
 
-Let the Join monoid be (S, {}, _union_). Similarly, we are guaranteeing that the unit element does its job.
+Let the Join monoid be (S, {}, _union_). Similarly, we are guaranteeing that the unit element "does nothing":
 
 ```
 union(s, {}) = s
