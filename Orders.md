@@ -96,4 +96,6 @@ Basically, it's easiest to define everything that has been defined up to this po
 
 A structure preserving function on orders (preorder, partial, or linear).
 
-A function f:S→S′ such that, for every pair of elements s1, s2 ∈ S, if s1 ⩽ s2, then f(s1) ⩽′ f(s2).
+A function f:S→S′ such that:
+
+For every pair of elements s1, s2 ∈ S, if s1 ⩽ s2, then f(s1) ⩽′ f(s2).
