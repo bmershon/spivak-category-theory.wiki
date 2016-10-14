@@ -13,3 +13,8 @@ A *pushout* of X and Y over W, then, is any set W for which we have an isomorphi
 *A simple example of a pushout being used to glue together two closed intervals.*
 
 ![screen shot 2016-10-13 at 7 48 51 pm](https://cloud.githubusercontent.com/assets/3190945/19373045/1f2c4586-917e-11e6-9417-c42f82f6de3a.png)
+
+- Join interval [0, 1] to interval [1, 2].
+- 1 should not be repeated.
+- Let 1 be the glue.
+- The two ones are in the same equivalence class; the quotient crushes multiple 1's down to a single 1.
