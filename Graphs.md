@@ -109,4 +109,4 @@ It turns out a path of length in in a graph is homomorphic to a chain graph. Fur
 
 A *congruence on a graph G* indicates how different paths in G are related. It is an equivalence relation generated from any *path equivalence declarations* in G. Transitivity becomes, more or less, concatenation of paths. Reflexivity certainly holds: a path is equivalent to itself (source and target are the same!).
 
-*N.B. In Spivak, congruences on a graph are used to explain schemas in databases, which are in turn used to suggest the mechanics of categories.
+*N.B. In Spivak, congruences on a graph are used to explain schemas in databases, which are in turn used to suggest the mechanics of categories.*
