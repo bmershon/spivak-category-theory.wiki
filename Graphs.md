@@ -104,3 +104,7 @@ This is a *homomorphism*, but not an *isomorphism*. The assignment of vertices g
 ### Paths in a graph
 
 It turns out a path of length in in a graph is homomorphic to a chain graph. Furthermore, there is an isomorphism  between graph homomorphisms [n] → G and the set of paths through the graph. That is, to come up with a path is to come up with a graph homomorphism. This does NOT mean any graph homomorphism is isomorphic to a chain graph.
+
+### Congruence on a graph
+
+A *congruence on a graph G* indicates how different paths in G are related. It is an equivalence relation generated from any *path equivalence declarations* in G. Transitivity becomes, more or less, concatenation of paths. Reflexivity certainly holds: a path is equivalent to itself (source and target are the same!).
