@@ -20,4 +20,6 @@ The column c for which all cells (*, c) are unique. One can uniquely identify a 
 
 Links one table to another. It is a column in table A which refers to the primary key column of another table.
 
-##
+## Data column
+
+Houses elementary data.
