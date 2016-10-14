@@ -22,4 +22,4 @@ Links one table to another. It is a column in table A which refers to the primar
 
 ## Data column
 
-Houses elementary data.
+Houses elementary data. If one were to force *data columns* to be foreign keys, they would be foreign keys into what Spivak calls *leaf tables* whicha are non-branching.
