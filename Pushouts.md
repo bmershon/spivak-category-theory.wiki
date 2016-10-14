@@ -10,3 +10,6 @@ Where the pullback notes unique fibers stringing X through W to Y (and Y through
 
 A *pushout* of X and Y over W, then, is any set W for which we have an isomorphism from Z to the *fiber sum*.
 
+A simple example of a *pushout* being used to glue together two closed intervals which share an endpoint:
+
+![screen shot 2016-10-13 at 7 48 51 pm](https://cloud.githubusercontent.com/assets/3190945/19373045/1f2c4586-917e-11e6-9417-c42f82f6de3a.png)
