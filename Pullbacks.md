@@ -48,6 +48,8 @@ If one extends a pullback diagram with further pullbacks, ambiguity does not exi
 
 An isomorphism exists between left-hand small rectangles and their enclosing rectangles. By "induction" this ambiguity can be resolved by successively recognizing isomorphisms between enclosing and successfully larger commutative rectangles.
 
+A proof that the left square and "larger" rectangle have isomorphisms between their pullbacks is shown, roughly, by recognizing the b in (a, b (b, c, c') pairs can be *ignored*.
+
 An example using an Olog (ontological *log*):
 
 ![screen shot 2016-10-08 at 12 47 21 pm](https://cloud.githubusercontent.com/assets/3190945/19215226/635721a4-8d55-11e6-8392-63d5dbb42291.png)
