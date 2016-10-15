@@ -21,7 +21,14 @@ The **pullback** of **X** and **Y** over **Z** is any set **W** for which we hav
 
 The commutative structure arises from projecting the pullback onto **X** and **Y** and then taking the respective projections to **Z** using the functions *f* (from **X**) and *g* (from **Y**). The projections ensure the pullback gives us elements of **X** and **Y** which can go to **Z**. Since the pullback is isomorphic to `X fiber_Z Y`, we know the resulting diagram would actually commute. The fiber product, as the name implies, strings **X** and **Y** together and ensures we only travel along *fibers*.
 
-#### Fun Facts
+### Universal property for pullbacks
+
+*The dotted arrow indicates the unique function which can be created to make everything commute if the rest of the diagram (before adding projections) already commutes.
+
+![screen shot 2016-10-15 at 10 24 39 am](https://cloud.githubusercontent.com/assets/3190945/19411591/e29ca058-92c1-11e6-8ad0-1b524e6671e4.png)
+
+
+### Fun Facts
 
 * If one of **X** or **Y** happens to be the empty set, then:
 
