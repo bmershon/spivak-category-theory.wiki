@@ -34,4 +34,4 @@ _Adding a bunch of arrows ensures the category laws hold for G._
 
 ![screen shot 2016-10-15 at 11 59 43 am](https://cloud.githubusercontent.com/assets/3190945/19412245/2654b6a2-92cf-11e6-88b6-92902d69bd4d.png)
 
-TODO (brooks): add more examples.
+TODO (brooks): Add more examples.
