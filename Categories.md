@@ -7,3 +7,11 @@ Such that:
 
 * There is an identity morphism for each object.
 * There is a way to compose morphisms (*the composition formula*).
+
+## Set (category of sets)
+
+The objects are sets and the morphisms are functions. Composition is merely function composition.
+
+### Fin (category of finite sets)
+
+Same as **Set**, except the sets must be finite. A *subcategory* Fin ⊆ Set.
