@@ -12,6 +12,8 @@ Such that:
 
 The objects are sets and the morphisms are functions. Composition is merely function composition.
 
-### Fin (category of finite sets)
+## Fin (category of finite sets)
 
 Same as **Set**, except the sets must be finite. A *subcategory* Fin ⊆ Set.
+
+## Mon (category of [monoids](https://github.com/bmershon/spivak-category-theory/wiki/Monoids))
