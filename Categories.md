@@ -24,6 +24,8 @@ Unit and associativity hold as a category because they [must hold for monoids](h
 
 ## Non-examples (and how to fix them)
 
+### A graph
+
 _Not a category if we take the vertices of G to be objects and the arrows to be morphisms. The category laws for identity functions (unit) and composition do not hold._
 
 ![screen shot 2016-10-15 at 11 59 36 am](https://cloud.githubusercontent.com/assets/3190945/19412240/f9d17926-92ce-11e6-8a24-eba3790950fb.png)
@@ -31,3 +33,5 @@ _Not a category if we take the vertices of G to be objects and the arrows to be 
 _Adding a bunch of arrows ensures the category laws hold for G._ 
 
 ![screen shot 2016-10-15 at 11 59 43 am](https://cloud.githubusercontent.com/assets/3190945/19412245/2654b6a2-92cf-11e6-88b6-92902d69bd4d.png)
+
+TODO (brooks): add more examples.
