@@ -3,7 +3,7 @@
 * Set of Objects.
 * Set of _morphisms_ between objects.
 
-Such that:
+Such that the following *category laws hold*:
 
 * There is an identity morphism for each object.
 * There is a way to compose morphisms (*the composition formula*).
