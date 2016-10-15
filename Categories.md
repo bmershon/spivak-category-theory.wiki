@@ -20,4 +20,4 @@ Same as **Set**, except the sets must be finite. A *subcategory* Fin ⊆ Set.
 
 Unit and associativity hold as a category because they [must hold for monoids](https://github.com/bmershon/spivak-category-theory/wiki/Monoids#monoid).
 
-## Grp (category of [groups](https://github.com/bmershon/spivak-category-theory/wiki/Groups)
+## Grp (category of [groups](https://github.com/bmershon/spivak-category-theory/wiki/Groups))
