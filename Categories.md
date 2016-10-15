@@ -17,3 +17,5 @@ The objects are sets and the morphisms are functions. Composition is merely func
 Same as **Set**, except the sets must be finite. A *subcategory* Fin ⊆ Set.
 
 ## Mon (category of [monoids](https://github.com/bmershon/spivak-category-theory/wiki/Monoids))
+
+Unit and associativity hold as a category because they [must hold for monoids](https://github.com/bmershon/spivak-category-theory/wiki/Monoids#monoid).
