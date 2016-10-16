@@ -35,3 +35,17 @@ _Adding a bunch of arrows ensures the category laws hold for G._
 ![screen shot 2016-10-15 at 11 59 43 am](https://cloud.githubusercontent.com/assets/3190945/19412245/2654b6a2-92cf-11e6-88b6-92902d69bd4d.png)
 
 TODO (brooks): Add more examples.
+
+
+## Alternate *visualization* of categories
+
+*Spivak presents the following diagram.*
+
+![screen shot 2016-10-16 at 1 53 47 pm](https://cloud.githubusercontent.com/assets/3190945/19420421/3723d6fa-93a8-11e6-834e-3962dcf2015f.png)
+
+The diagram expresses the objects, arrows between objects, unit morphisms, and composition of morphisms required in the definition of a category.
+
+* A set Ob(C).
+* A set of homomorphisms of the category C.
+* "Accessor" functions *dom* and *cod* which return the object in the domain or codomain, respectively, of some homomorphism of C. 
+* A function *comp* which gives a way to compose any two homomorphisms of C.
