@@ -47,5 +47,6 @@ The diagram expresses the objects, arrows between objects, unit morphisms, and c
 
 * A set Ob(C).
 * A set of homomorphisms of the category C.
+* A function *ids* which gives, for any object in category C, the morphism in Hom<sub>C</sub> which serves as the unit morphism.
 * "Accessor" functions *dom* and *cod* which return the object in the domain or codomain, respectively, of some homomorphism of C. 
 * A function *comp* which gives a way to compose any two homomorphisms of C.
