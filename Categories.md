@@ -1,5 +1,7 @@
 ## Category
 
+> Categories are generalized monoids.
+
 * Set of Objects.
 * Set of _morphisms_ between objects.
 
