@@ -4,6 +4,8 @@ A functor preserves [*category laws*](https://github.com/bmershon/spivak-categor
 
 ## Forgetful functors
 
+> You can use a smartphone as a paperweight.
+
 One can "downgrade" categories to their closely related cousins:
 
 * **Grp** to **Mon**. Forget every element has an inverse.
