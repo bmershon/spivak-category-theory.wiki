@@ -50,3 +50,5 @@ The diagram expresses the objects, arrows between objects, unit morphisms, and c
 * A function *ids* which gives, for any object in category C, the morphism in Hom<sub>C</sub> which serves as the unit morphism.
 * "Accessor" functions *dom* and *cod* which return the object in the domain or codomain, respectively, of some homomorphism of C. 
 * A function *comp* which gives a way to compose any two homomorphisms of C.
+
+Note the use of a fiber product to define a pullback of Hom<sub>C</sub> and Hom<sub>C</sub> over the objects of category C.
