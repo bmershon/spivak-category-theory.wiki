@@ -19,3 +19,4 @@ The notes contained in this wiki (e.g., [Monoids](https://github.com/bmershon/sp
 ## Supplementary reading
 
 - [Abstraction in Technical Computing](https://github.com/JeffBezanson/phdthesis/blob/master/main.pdf) by Jeff Bezanson. This is a PhD thesis revolving around the [Julia](https://en.wikipedia.org/wiki/Julia_(programming_language)) programming language.
+- [Video](https://vimeo.com/12428370) of Spivak talking about databases interpreted as categories with [slides](https://github.com/bmershon/category-theory-resources/blob/master/reading/spivak-databases_are_categories.pdf).
