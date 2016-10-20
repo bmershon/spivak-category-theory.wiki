@@ -54,3 +54,11 @@ The diagram expresses the objects, arrows between objects, unit morphisms, and c
 * A function *comp* which gives a way to compose any two homomorphisms of C.
 
 Note the use of a fiber product to define a pullback of Hom<sub>C</sub> and Hom<sub>C</sub> over the objects of category C. Naturally this operation is needed to define composition of morphisms.
+
+## Monoid as a category
+
+> A monoid is a category with one object.
+
+And on a related note:
+
+> A monoid homomorphism is just a functor between one-object categories.
