@@ -20,4 +20,4 @@ The notes contained in this wiki (e.g., [Monoids](https://github.com/bmershon/sp
 
 - [Abstraction in Technical Computing](https://github.com/JeffBezanson/phdthesis/blob/master/main.pdf) by Jeff Bezanson. This is a PhD thesis revolving around the [Julia](https://en.wikipedia.org/wiki/Julia_(programming_language)) programming language.
 - [Video](https://vimeo.com/12428370) of Spivak talking about databases interpreted as categories with [slides](https://github.com/bmershon/category-theory-resources/blob/master/reading/spivak-databases_are_categories.pdf).
-- [Project Napkin](http://www.mit.edu/~evanchen/napkin.html) by Evan Chen. Chapter 6 (of the most recent draft) attempts to lay out important concepts in Category Theory (very quickly). Companion reader to Spivak.
+- [Project Napkin](http://www.mit.edu/~evanchen/napkin.html) by Evan Chen. Chapter 6 (of the most recent draft) attempts to lay out important concepts in Category Theory (very quickly). Companion reader to Spivak. Perhaps most useful in orienting oneself within the territory before slowly engaging Spivak's presentation.
