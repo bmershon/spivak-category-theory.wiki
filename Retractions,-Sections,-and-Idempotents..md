@@ -20,7 +20,7 @@ r(f(a)) yields a for all A in A
 
 ## Section ("Choice problem")
 
-> How do I _choose_ to leave so I can come back (by *f*).
+> How do I _choose_ a way to leave so I can come back (by *f*).
 
 A *section* is a map s from B to A for which
 
