@@ -1,7 +1,5 @@
 ## Retraction ("Determination problem")
 
-> How do _determine_ a way to get back after I've gone (with *f*)?
-
 ```
 let f = (a: A) => B
 ```
@@ -20,7 +18,22 @@ r(f(a)) yields a for all A in A
 
 ## Section ("Choice problem")
 
-> How do I _choose_ a way to leave so I can come back (by *f*).
+### Prototypical Example
+
+Given a map *f*:
+
+```
+let f = (c: Citizen) => District
+```
+
+which gives the district in which a citizen resides. Now also announce a map *s*:
+
+```
+let s = (d: District) => a: Citizen
+```
+
+which gives the representative for a given district. We assume that the representative of a district is a citizen who resides in that district. The map *s* is referred to as a *section* since `f(s(d)) = d` for all d.
+
 
 A *section* is a map s from B to A for which
 
