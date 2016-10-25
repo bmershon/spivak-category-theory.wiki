@@ -42,3 +42,7 @@ A *section* is a map s from B to A for which
 ```
 f(s(b)) yields b for all b in B
 ```
+
+## Idempotent
+
+An endomap _e_ is called *idempotent* if `e(e(t)) = t` for all t.
