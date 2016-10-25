@@ -34,7 +34,7 @@ let s = (d: District) => a: Citizen
 
 which gives the representative for a given district. We assume that the representative of a district is a citizen who resides in that district. The map *s* is referred to as a *section* since `f(s(d)) = d` for all d. The choice of a *section* mapping presents as an example of the _Choice problem_.
 
-**Fun fact:** If a section exists for a map *f* from A to B, then for any other T and a map *y* from T to B, there is a map *x* from T to A for which `f(x(t)) = y(t)`.
+**Fun fact:** If a section exists for a map *f* from A to B, then for any other T and a map *y* from T to B, there is a map *x* from T to A for which `f(x(t)) = y(t)`. Why? Imagine taking the composite of *s* following _y_.
 
 
 A *section* is a map s from B to A for which
