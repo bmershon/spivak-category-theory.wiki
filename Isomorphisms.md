@@ -1,7 +1,7 @@
 - A map _f_ A to B may have a _section_ _s_ satisfying `f(s(b)) = id(b)`.
 - A map _f_ A to B may have a _retraction_ _r_ satisfying `r(f(a)) = id(a)`.
 
-*The following diagram summarizes the general concepts associated with sections and retractions. A prototypical example is offered for the Choice problem of finding a section (if one exists) which emphasizes the relative size of sets A and B.*
+*The following diagram summarizes the general concepts associated with sections and retractions. A prototypical example is offered for the "choice problem" of finding a section (if one exists) which emphasizes the relative size of sets A and B.*
 
 ![Summary of sections and retractions.](https://github.com/bmershon/spivak-category-theory/raw/master/img/sections_and_retractions.png)
 
