@@ -1,3 +1,8 @@
+*Motivating diagram:*
+
+![Summary of sections and retractions.](https://github.com/bmershon/spivak-category-theory/raw/master/img/sections_and_retractions.png)
+
+
 ## Retraction ("Determination problem")
 
 ```
