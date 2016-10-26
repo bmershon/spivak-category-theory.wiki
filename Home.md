@@ -4,7 +4,7 @@ An initial curriculum was formed from the [Stanford Category Theory Reading Guid
 
 The notes contained in this wiki (e.g., [Monoids](https://github.com/bmershon/spivak-category-theory/wiki/Monoids)) are designed to serve as a quick lookup and companion to the full text by Spivak; they are *not* meant to be read in isolation. When possible, *plain English* attempts at explication are favored, where rigor is left to the full text. It is often the case that a concept will be referred to later in the text and a quick reminder is needed of its earlier introduction. If anything, the notes should help to orient oneself around the *territory* of the material to learn. Dive in to any page of interest. They were written by the author as a means for laying breadcrumbs for himself as he made his way through the texts.
 
-Original diagrams (such as [this one](https://github.com/bmershon/spivak-category-theory/blob/master/img/sections_and_retractions.png)) can be identified by the included name of the author. Many thanks to Spivak for the numerous other diagrams that have been included here and there. In the future, all diagrams will be drawn anew, so that no cribbing can be found.
+Original diagrams (such as [this one](https://github.com/bmershon/spivak-category-theory/blob/master/img/sections_and_retractions.png)) can be identified by the included name of the author. Many thanks to Spivak for the numerous other diagrams that have been included here and there as a means to read quickly and not pause to recreate them. In the future, all diagrams will be drawn anew, because cribbing is bad, and drawing diagrams is fun (though time-consuming).
 
 ## Textbooks
 
