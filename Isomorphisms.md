@@ -1,3 +1,6 @@
+- A map _f_ A to B may have a _section_ _s_ satisfying `f(s(b)) = id(b)`.
+- A map _f_ A to B may have a _retraction_ _r_ satisfying `r(f(a)) = id(a)`.
+
 *Motivating diagram:*
 
 ![Summary of sections and retractions.](https://github.com/bmershon/spivak-category-theory/raw/master/img/sections_and_retractions.png)
