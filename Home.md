@@ -20,10 +20,11 @@ The pages contained in this wiki reflect the author's note taking in the process
 
 ## Textbooks
 
-- (Primary, gentler introduction) [*Category Theory for the Sciences*](https://github.com/bmershon/category-theory/blob/master/reading/Category_Theory_for_the_Sciences_(MIT_Press)_Spivak.pdf) by David I. Spivak. ([*Old free Version*](https://github.com/bmershon/category-theory/blob/master/reading/Category_Theory_for_Scientists_(Old%20Version)_Spivak.pdf)).
+- (Primary, gentler introduction) [*Category Theory for the Sciences*](https://github.com/bmershon/category-theory/blob/master/reading/Category_Theory_for_the_Sciences_(MIT_Press)_Spivak.pdf) by David I. Spivak.
   - [Reading Guide](http://ocw.mit.edu/courses/mathematics/18-s996-category-theory-for-scientists-spring-2013/readings/) from David Spivak's 2013 MIT OCW offering.
   - [Amazon](https://www.amazon.com/Category-Theory-Sciences-MIT-Press/dp/0262028131).
   - [Free HTML version](http://category-theory.mitpress.mit.edu/toc.html#chap-4) (in Spivak's words, less fun).
+  - ([*Old free Version*](https://github.com/bmershon/category-theory/blob/master/reading/Category_Theory_for_Scientists_(Old%20Version)_Spivak.pdf)).
 
 - (Secondary, complement to Spivak) Conceptual Mathematics by William Lawvere and Stephen Schanuel. Really builds categorical thinking from the ground up, with a nod to philosophical implications.
   - [Amazon](https://www.amazon.com/Conceptual-Mathematics-First-Introduction-Categories/dp/052171916X).
