@@ -13,7 +13,10 @@ Original diagrams (such as [this one](https://github.com/bmershon/spivak-categor
   - [Amazon](https://www.amazon.com/Category-Theory-Sciences-MIT-Press/dp/0262028131).
   - [Free HTML version](http://category-theory.mitpress.mit.edu/toc.html#chap-4) (in Spivak's words, less fun).
 
-- (Secondary, more abstract companion to Spivak) [*Category Theory*](https://github.com/bmershon/category-theory/blob/master/reading/awodey-2006-category_theory.pdf) by Steve Awodey.
+- (Secondary, complement to Spivak) Conceptual Mathematics by William Lawvere and Stephen Schanuel. Really builds categorical thinking from the ground up, with a nod to philosophical implications.
+  - [Amazon](https://www.amazon.com/Conceptual-Mathematics-First-Introduction-Categories/dp/052171916X).
+
+- (Tertiary, more abstract companion to Spivak) [*Category Theory*](https://github.com/bmershon/category-theory/blob/master/reading/awodey-2006-category_theory.pdf) by Steve Awodey. 
   - [Amazon](https://www.amazon.com/Category-Theory-Oxford-Logic-Guides/dp/0199237182/ref=sr_1_2?s=books&ie=UTF8&qid=1474175915&sr=1-2&keywords=category+theory).
 
 ## Supplementary reading
