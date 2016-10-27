@@ -12,7 +12,7 @@ Here is the author's course (*italics* are TODO):
 
 - Through Chapter 4 of Spivak, started 5.
 - Switched to Lawvere.
-_- Dip into [Evan Chen's Napkin Project](http://www.mit.edu/~evanchen/napkin.html) sporadically for things like Groups. Since sections are 15 pages or less, these sojourns don't tend to distract. They either pique curiosities or clarify how some ideas are related. I treat this resource like the OED: a quick, index, authoritative reference with particularly useful *see also* references._
+- _Dip into [Evan Chen's Napkin Project](http://www.mit.edu/~evanchen/napkin.html) sporadically for things like Groups. Since sections are 15 pages or less, these sojourns don't tend to distract. They either pique curiosities or clarify how some ideas are related. I treat this resource like the OED: a quick, index, authoritative reference with particularly useful *see also* references._
 - _Resume Spivak._
 - _Pick through Awodey._
 
