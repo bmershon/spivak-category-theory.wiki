@@ -6,6 +6,18 @@ The notes contained in this wiki (e.g., [Monoids](https://github.com/bmershon/sp
 
 Original diagrams (such as [this one](https://github.com/bmershon/spivak-category-theory/blob/master/img/sections_and_retractions.png)) can be identified by the included name of the author. Many thanks to Spivak for the numerous other diagrams that have been included here and there as a means to read quickly and not pause to recreate them. In the future, all diagrams will be drawn anew, because cribbing is bad, and drawing diagrams is fun (though time-consuming).
 
+## Reading guide
+
+Here is the author's course (*italics* are TODO):
+
+- Through Chapter 4 of Spivak, started 5.
+- Switched to Lawvere.
+_- Dip into [Evan Chen's Napkin Project](http://www.mit.edu/~evanchen/napkin.html) sporadically for things like Groups. Since sections are 15 pages or less, these sojourns don't tend to distract. They either pique curiosities or clarify how some ideas are related. I treat this resource like the OED: a quick, index, authoritative reference with particularly useful *see also* references._
+- _Resume Spivak._
+- _Pick through Awodey._
+
+The pages contained in this wiki reflect the author's note taking in the process of moving through the readings.
+
 ## Textbooks
 
 - (Primary, gentler introduction) [*Category Theory for the Sciences*](https://github.com/bmershon/category-theory/blob/master/reading/Category_Theory_for_the_Sciences_(MIT_Press)_Spivak.pdf) by David I. Spivak. ([*Old free Version*](https://github.com/bmershon/category-theory/blob/master/reading/Category_Theory_for_Scientists_(Old%20Version)_Spivak.pdf)).
@@ -23,4 +35,4 @@ Original diagrams (such as [this one](https://github.com/bmershon/spivak-categor
 
 - [Abstraction in Technical Computing](https://github.com/JeffBezanson/phdthesis/blob/master/main.pdf) by Jeff Bezanson. This is a PhD thesis revolving around the [Julia](https://en.wikipedia.org/wiki/Julia_(programming_language)) programming language.
 - [Video](https://vimeo.com/12428370) of Spivak talking about databases interpreted as categories with [slides](https://github.com/bmershon/category-theory-resources/blob/master/reading/spivak-databases_are_categories.pdf).
-- [Project Napkin](http://www.mit.edu/~evanchen/napkin.html) by Evan Chen. Chapters 23-25 (of the most recent draft) attempts to lay out important concepts in Category Theory (very quickly). Companion reader to Spivak. Perhaps most useful in orienting oneself within the territory before slowly engaging Spivak's presentation.
+- [Napkin Project](http://www.mit.edu/~evanchen/napkin.html) by Evan Chen. Chapters 23-25 (of the most recent draft) attempts to lay out important concepts in Category Theory (very quickly). Companion reader to Spivak. Perhaps most useful in orienting oneself within the territory before slowly engaging Spivak's presentation.
