@@ -19,4 +19,3 @@ f(n) == beta(beta(beta(... f(0)...))
 ```
 
 where `beta()` is the endomap of the object we in the category of endomaps that we are studying. Choosing where 0 in the probe (test) object is sent fully determines where the other natural numbers are sent under `f()`.
-
