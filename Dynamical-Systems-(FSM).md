@@ -28,4 +28,4 @@ Factoring maps from the successor object through a cycle of length N lets us tes
 
 ### Unique objects in the category of endomaps
 
-- Two dots: male goes to female, which goes to itself. The arrows are part of `motherOf()`. There is a gender map which can be used to study the "genders" of elements of some object `X` in the category of endomaps.
+- Two dots: male goes to female, which goes to itself. There is a gender map which can be used to study the "genders" of elements of some object `X` in the category of endomaps, where X may be the set of all people with its endomap the `motherOf()` function.
