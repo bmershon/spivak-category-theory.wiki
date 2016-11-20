@@ -8,4 +8,12 @@ Take a simple object in the category of endomaps: The set of natural numbers wit
 sigma(n) => n + 1
 ```
 
-The element 0 is preceded by no other element: no arrow is incident to the element 0. The element 0 has no [positive properties](https://github.com/bmershon/spivak-category-theory/wiki/Positive-Properties-(are-preserved-by-maps)).
+The element 0 is preceded by no other element: no arrow is incident to the element 0. The element 0 has no [positive properties](https://github.com/bmershon/spivak-category-theory/wiki/Positive-Properties-(are-preserved-by-maps)). This lack of positive properties allows a map between objects of the category of endomaps to take zero to any element in some other object, while still preserving structure.
+
+It can be shown by induction that each mapping under `f()` of an element `n` in the "natural-number-successor-map" object must map to the corresponding element in the probed object such that the probed object's endomap, applied n times to `f(0)` must satisfy: 
+
+```
+f(n) == beta(beta(beta(... f(0)...))
+```
+
+
