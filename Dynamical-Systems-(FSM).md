@@ -4,6 +4,8 @@ An endomap interpreted as a *dynamical system* (or finite state machine) can be 
 
 ### Using the Successor Object (in category of endomaps)
 
+This object is an instrument with which we can study each element of an object of the category of endomaps.
+
 Take a simple object in the category of endomaps: The set of natural numbers with the successor map:
 
 ```
@@ -19,3 +21,7 @@ f(n) == beta(beta(beta(... f(0)...))
 ```
 
 where `beta()` is the endomap of the object we in the category of endomaps that we are studying. Choosing where 0 in the probe (test) object is sent fully determines where the other natural numbers are sent under `f()`.
+
+## Using a cycle of length N
+
+Factoring maps from the successor object through a cycle of length N lets us test elements of the object of the category of endomaps that we are studying for periodicity of N.
