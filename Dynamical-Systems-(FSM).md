@@ -2,6 +2,8 @@ An endomap interpreted as a *dynamical system* (or finite state machine) can be 
 
 ## Probing
 
+### Using the Successor Object (in category of endomaps)
+
 Take a simple object in the category of endomaps: The set of natural numbers with the successor map:
 
 ```
