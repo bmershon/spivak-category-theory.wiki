@@ -22,6 +22,10 @@ f(n) == beta(beta(beta(... f(0)...))
 
 where `beta()` is the endomap of the object we in the category of endomaps that we are studying. Choosing where 0 in the probe (test) object is sent fully determines where the other natural numbers are sent under `f()`.
 
-## Using a cycle of length N
+### Using a cycle of length N
 
 Factoring maps from the successor object through a cycle of length N lets us test elements of the object of the category of endomaps that we are studying for periodicity of N.
+
+### Unique objects in the category of endomaps
+
+- Two dots: male goes to female, which goes to itself. The arrows are part of `motherOf()`. There is a gender map which can be used to study the "genders" of elements of some object `X` in the category of endomaps.
