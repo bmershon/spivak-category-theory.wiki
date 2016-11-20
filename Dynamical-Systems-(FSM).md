@@ -29,3 +29,4 @@ Factoring maps from the successor object through a cycle of length N lets us tes
 ### Unique objects in the category of endomaps
 
 - Two dots: male goes to female, which goes to itself. There is a gender map which can be used to study the "genders" of elements of some object `X` in the category of endomaps, where X may be the set of all people with its endomap the `motherOf()` function.
+- Stability: like the successor object, except zero goes to itself, 1 goes to 0, 2 goes to 1, 3 goes to 2,... and infinity goes to itself. This category lets us probe a dynamical system (again, an object in the category of endomaps!) for elements (states) which will eventaully lead to rest states after a certain number of discrete time steps.
