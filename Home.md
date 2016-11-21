@@ -20,7 +20,7 @@ instead of
 
 ## Reading guide
 
-Here is the author's course (*italics* are TODO):
+My (Brooks) course so far (*italics* are TODO):
 
 - Through Chapter 4 of Spivak, started 5.
 - Switched to Lawvere.
