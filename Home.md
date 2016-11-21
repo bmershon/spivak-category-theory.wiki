@@ -6,7 +6,17 @@ The notes contained in this wiki (e.g., [Monoids](https://github.com/bmershon/sp
 
 Original diagrams (such as [this one](https://github.com/bmershon/spivak-category-theory/blob/master/img/sections_and_retractions.png)) can be identified by the included name of the author. Many thanks to Spivak for the numerous other diagrams that have been included here and there as a means to read quickly and not pause to recreate them. In the future, all diagrams will be drawn anew, because cribbing is bad, and drawing diagrams is fun (though time-consuming). For now, no [tikz](http://www.texample.net/tikz/).
 
-Also note that I currently favor math-y expression written as functional programming expressions, since that approach works will with [GH-flavored markdown](https://guides.github.com/features/mastering-markdown/). That might not be a good idea, but for now I'm experimenting with just writing out `f(alpha(x))` instead of `(f ○ α) (x)`.
+Also note that I currently favor math-y expression written as functional programming expressions, since that approach works will with [GH-flavored markdown](https://guides.github.com/features/mastering-markdown/). That might not be a good idea, but for now I'm experimenting with just writing out:
+
+```
+f(alpha(x))
+```
+
+instead of
+
+```
+(f ○ α) (x).
+```
 
 ## Reading guide
 
