@@ -10,10 +10,6 @@ A terminal object `S` in a category is an object such that each other object in 
 
 - Two terminal objects in a category `C` have in common all of the properties that can be expressed by maps in category `C`.
 
-## Terminal Object used as a Point
-
-A terminal object is called a point when we create the map from the singleton `{1}` object to some other object `X` in the category.
-
 ## Examples
 
 - In the category of endomaps: a singleton set with one arrow emanating from and pointing to that single element.
