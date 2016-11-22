@@ -12,4 +12,4 @@ A terminal object `S` in a category is an object such that each other object in 
 
 ## Terminal Object used as a Point
 
-A terminal object is called a point when we create the map from the `{1}` object to some other object `X` in the category.
+A terminal object is called a point when we create the map from the singleton `{1}` object to some other object `X` in the category.
