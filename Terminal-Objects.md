@@ -13,3 +13,8 @@ A terminal object `S` in a category is an object such that each other object in 
 ## Terminal Object used as a Point
 
 A terminal object is called a point when we create the map from the singleton `{1}` object to some other object `X` in the category.
+
+## Examples
+
+- In the category of endomaps: a singleton set with one arrow emanating from and pointing to that single element.
+- In the category of irreflexive graphs (arrows, points, source(), target(), and no *preferred loop*): a single arrow and a single point, where the source and target of the single arrow map to the single point.
