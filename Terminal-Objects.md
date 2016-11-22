@@ -1,4 +1,4 @@
-> It all ends here.
+> One is the loneliest number. But it's a special number, too.
 
 ## Terminal Object
 
