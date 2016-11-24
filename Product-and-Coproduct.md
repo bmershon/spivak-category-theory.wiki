@@ -21,7 +21,7 @@ Intuitively, each element of **A** is an element in the grid. Since *f* and *g* 
 
 *The universal property of products involves taking a set to a grid and then projecting down to the axis you care about.* 
 
-## Coproduct
+## Coproduct (or sum)
 
 > Anytime behavior is determined by cases, a coproduct is involved.
 
