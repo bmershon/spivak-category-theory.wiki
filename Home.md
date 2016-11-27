@@ -18,6 +18,8 @@ instead of
 (f ○ α) (x).
 ```
 
+It is also easier to manage a "flat" architecture of GitHub _wiki_ pages than to recreate a digested version of Spivak or Lawvere as a properly LaTeX-typeset document.
+
 ## Reading guide
 
 My (Brooks) course so far (*italics* are TODO):
